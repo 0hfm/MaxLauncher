@@ -124,7 +124,7 @@ If you find a security vulnerability, do not open a public issue. Report it priv
 
 ## 12. Support
 
-To report a bug or request a feature, open an issue on the [Issues](https://github.com/0hfm/MaxLauncher/issues) page. Include your MaxLauncher version, your Windows version and a description of the problem.
+To report a bug or request a feature, open an issue on the [Discord Server](https://discord.com/invite/p82FeBgnxn) . Include your MaxLauncher version, your Windows version and a description of the problem.
 
 ---
 
