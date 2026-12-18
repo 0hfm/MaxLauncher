@@ -80,7 +80,6 @@ MaxLauncher connects only to the following services, and only for the purpose in
 | Forge | `files.minecraftforge.net`, `maven.minecraftforge.net` | Forge mod loader |
 | NeoForge | `maven.neoforged.net` | NeoForge mod loader |
 | GitHub | `api.github.com`, `github.com` | Update check and download, on request only |
-| Microsoft, Cloudflare | `www.msftconnecttest.com`, `www.cloudflare.com` | Connectivity check, only after a failed download |
 
 All connections use HTTPS, except the Microsoft connectivity check, which transfers no data other than the request itself. Links to Discord in the launcher open in your web browser and are never contacted automatically.
 
