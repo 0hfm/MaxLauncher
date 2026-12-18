@@ -120,7 +120,7 @@ MaxLauncher is not an official Minecraft product. It is not approved by or assoc
 
 ## 11. Security
 
-If you find a security vulnerability, do not open a public issue. Report it privately through [GitHub Security Advisories](https://github.com/0hfm/MaxLauncher/security/advisories/new). Only files downloaded from the official Releases page of this repository are genuine.
+If you find a security vulnerability, do not open a public issue. Report it privately through [GitHub Security Advisories](https://github.com/0hfm/MaxLauncher/security/advisories/new). Only files downloaded from the official Releases page of this repository are real.
 
 ## 12. Support
 
