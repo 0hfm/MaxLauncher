@@ -4,7 +4,7 @@ Launcher per **Minecraft: Java Edition** per Windows.
 
 ## Scaricare
 
-Vai su **[Releases](../../releases/latest)**, scarica `MaxLauncher-<versione>.zip`, estrailo in una cartella e avvia `MaxLauncher.exe`.
+Vai su **[Releases](../../releases/latest)**,`.
 
 ## Aggiornamenti
 
