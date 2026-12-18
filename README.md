@@ -19,28 +19,28 @@ Native Windows app built in C++ and Direct2D: under 1 MB, nothing else to instal
 
 ## Features
 
-### 🎮 Play
+###  Play
 - **Every version**: releases, snapshots and older versions, with search, filters and sorting by last played.
 - **Mod loaders built in**: install **Fabric**, **Forge** and **NeoForge** in one click, together with the right Minecraft version.
 - **Automatic Java**: the correct Java runtime is downloaded for each version. Nothing to set up.
 - **Fast, verified downloads**: game files, libraries and assets download in parallel and are checked with SHA-1.
 - **Live progress**: percentage, current step, speed and a cancel button. A cancelled install never stays half-done.
 
-### 🎨 Look & feel
+###  Look & feel
 - Hardware-accelerated UI rendered with **Direct2D**: smooth 60 fps with low CPU usage.
 - **6 colour themes**: green, blue, purple, red, orange and pink.
 - Animated background and optional background music.
 - A pixel-art **pet** (cat or dog) that naps on the Play button and wakes up when you hover over it.
 - **MaxLauncher Basic** resource pack, applied automatically on 1.21 and newer.
 
-### ⚙️ Control
+###  Control
 - **Up to 8 offline accounts**, each with its own profile picture.
 - RAM, custom Java path, JVM arguments and game resolution.
 - **AutoLauncher**: the launcher hides while you play and comes back when you close the game.
 - Play-time tracking and the latest Minecraft news on the home page.
 - Available in **English** and **Italian**.
 
-### 🔄 Auto-update
+###  Auto-update
 - Built-in update check: **Settings → About → Check for updates**.
 - One click downloads the new version, installs it and restarts the launcher.
 
