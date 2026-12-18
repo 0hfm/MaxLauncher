@@ -8,7 +8,7 @@ Launcher for Minecraft: Java Edition on Windows.
 
 [![Latest release](https://img.shields.io/github/v/release/0hfm/MaxLauncher?label=release&color=3c8527)](https://github.com/0hfm/MaxLauncher/releases/latest)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4)
-![License](https://img.shields.io/badge/license-proprietary-555555)
+![License](https://img.shields.io/badge/license-all%20rights%20reserved-555555)
 
 </div>
 
@@ -35,12 +35,7 @@ Launcher for Minecraft: Java Edition on Windows.
 
 Official builds are published only on the [Releases](https://github.com/0hfm/MaxLauncher/releases/latest) page of this repository. Do not download MaxLauncher from any other source.
 
-| File | Description |
-|---|---|
-| `MaxLauncher-Setup-<version>.exe` | Installer. Recommended for most users. |
-| `MaxLauncher-<version>.zip` | Portable package. Extract it and run `MaxLauncher.exe`. |
-
-The installer installs MaxLauncher for the current user in `%LOCALAPPDATA%\Programs\MaxLauncher`. Administrator rights are not required. It creates a Start menu entry and, optionally, a desktop shortcut.
+Download **MaxLauncher Setup** (`MaxLauncher-Setup.exe`) from the latest release and run it. The installer installs MaxLauncher for the current user in `%LOCALAPPDATA%\Programs\MaxLauncher`. Administrator rights are not required. It creates a Start menu entry and, optionally, a desktop shortcut.
 
 MaxLauncher is not yet signed with a code-signing certificate. Windows SmartScreen may therefore show a warning the first time the program is run. Select **More info**, then **Run anyway**.
 
@@ -80,6 +75,7 @@ MaxLauncher connects only to the following services, and only for the purpose in
 | Forge | `files.minecraftforge.net`, `maven.minecraftforge.net` | Forge mod loader |
 | NeoForge | `maven.neoforged.net` | NeoForge mod loader |
 | GitHub | `api.github.com`, `github.com` | Update check and download, on request only |
+| Microsoft, Cloudflare | `www.msftconnecttest.com`, `www.cloudflare.com` | Connectivity check, only after a failed download |
 
 All connections use HTTPS, except the Microsoft connectivity check, which transfers no data other than the request itself. Links to Discord in the launcher open in your web browser and are never contacted automatically.
 
@@ -103,8 +99,6 @@ You can open this folder from **Settings > About > Data folder**. You may delete
 ## 7. Uninstallation
 
 Open **Settings > Apps > Installed apps** in Windows, select **MaxLauncher**, then **Uninstall**. The uninstaller removes the program files. Your data folder, including your worlds, is kept. To remove it as well, delete `%USERPROFILE%\.maxlauncher` manually.
-
-If you use the portable package, delete the folder where you extracted it.
 
 ## 8. Terms of Use
 
